@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/RecipeDef[
+			@Name="ADS_Cat3" or
+			@Name="ADS_Cat2" or
+			@Name="ADS_Cat1"
+		]/recipeUsers</xpath>
+		<value>
+			<li>BMT_DuneStrider</li>
+			<li>BMT_Sandstalker</li>
+			<li>BMT_OrchidOkapi</li>
+			<li>BMT_Tamarin</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/RecipeDef[
+			@Name="ADS_Cat2" or
+			@Name="ADS_Cat1"
+		]/recipeUsers</xpath>
+		<value>
+			<li>BMT_Heron</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/RecipeDef[
+			@Name="ADS_Cat1"
+		]/recipeUsers</xpath>
+		<value>
+			<li>BMT_Scarab</li>
+			<li>BMT_Sunsnake</li>
+			<li>BMT_PalmWarbler</li>
+			<li>BMT_GemScorpion</li>
+			<li>BMT_Tarimtula</li>
+		</value>
+	</Operation>
+
+</Patch>

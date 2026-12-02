@@ -109,5 +109,8 @@
 		<li IfModActive="tachyonite.pawnmorpherpublic">1.6/ModCompat/Pawnmorpher</li>
 		<li IfModActive="Rihlsul.AlbinoFluffy">1.6/ModCompat/Rihlsul/AlbinoFluffy</li>
 		<li IfModActive="Rihlsul.BigFluffy">1.6/ModCompat/Rihlsul/BigFluffy</li>
+		<li IfModActive="BiomesTeam.BiomesCore">1.6/ModCompat/Biomes/Core</li>
+		<li IfModActive="BiomesTeam.BiomesPrehistoric">1.6/ModCompat/Biomes/Prehistoric</li>
+		<li IfModActive="BiomesTeam.Oasis">1.6/ModCompat/Biomes/Oasis</li>
 	  </v1.6>
 </loadFolders>

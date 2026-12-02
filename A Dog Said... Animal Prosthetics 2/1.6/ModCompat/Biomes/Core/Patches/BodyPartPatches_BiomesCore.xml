@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>
+
+<!--     Power claw on sickle claws -->
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RecipeDef[defName="InstallPowerClawAnimal"]/appliedOnFixedBodyParts</xpath>
+        <value>
+            <li>BMT_RearSickleClaw</li>
+        </value>
+    </Operation>
+
+<!--     BMT_Tail patches -->
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RecipeDef[defName="InstallSimpleProstheticTailAnimal"]/appliedOnFixedBodyParts</xpath>
+        <value>
+            <li>BMT_Tail</li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RecipeDef[defName="InstallBionicTailAnimal"]/appliedOnFixedBodyParts</xpath>
+        <value>
+            <li>BMT_Tail</li>
+        </value>
+    </Operation>
+
+<!--     BMT_DinoBeak patches -->
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RecipeDef[defName="InstallBionicJawAnimal"]/appliedOnFixedBodyParts</xpath>
+        <value>
+            <li>BMT_DinoBeak</li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RecipeDef[defName="InstallDentureAnimal"]/appliedOnFixedBodyParts</xpath>
+        <value>
+            <li>BMT_DinoBeak</li>
+        </value>
+    </Operation>
+</Patch>
+
