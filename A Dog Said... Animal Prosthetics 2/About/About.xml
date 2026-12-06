@@ -43,6 +43,9 @@
 		<li>tachyonite.pawnmorpherpublic</li>
 		<li>Rihlsul.AlbinoFluffies</li>
 		<li>Rihlsul.BigFluffies</li>
+		<li>BiomesTeam.BiomesCore</li>
+		<li>BiomesTeam.BiomesPrehistoric</li>
+		<li>BiomesTeam.Oasis</li>
 	</loadAfter>
 	<incompatibleWith>
 		<li>spoonshortage.adogsaidanimalprosthetics</li>

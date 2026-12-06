@@ -109,6 +109,11 @@
 		<li IfModActive="tachyonite.pawnmorpherpublic">1.6/ModCompat/Pawnmorpher</li>
 		<li IfModActive="Rihlsul.AlbinoFluffies">1.6/ModCompat/Rihlsul/AlbinoFluffy</li>
 		<li IfModActive="Rihlsul.BigFluffies">1.6/ModCompat/Rihlsul/BigFluffy</li>
+		<li IfModActive="BiomesTeam.BiomesCore">1.6/ModCompat/Biomes/Core</li>
+		<li IfModActive="BiomesTeam.BiomesPrehistoric">1.6/ModCompat/Biomes/Prehistoric</li>
+		<li IfModActive="BiomesTeam.Oasis">1.6/ModCompat/Biomes/Oasis</li>
+	  </v1.6>
+</loadFolders>
 	  </v1.6>
 	  <v1.7>
 		<li>/</li>
@@ -146,7 +151,10 @@
 		<li IfModActive="abrolo.grimstone.beasts">1.7/ModCompat/GrimstoneBeasts</li>
 		<li IfModActive="spino.megafauna">1.7/ModCompat/Megafauna</li>
 		<li IfModActive="tachyonite.pawnmorpherpublic">1.7/ModCompat/Pawnmorpher</li>
-		<li IfModActive="Rihlsul.AlbinoFluffy">1.7/ModCompat/Rihlsul/AlbinoFluffy</li>
-		<li IfModActive="Rihlsul.BigFluffy">1.7/ModCompat/Rihlsul/BigFluffy</li>
+		<li IfModActive="Rihlsul.AlbinoFluffies">1.7/ModCompat/Rihlsul/AlbinoFluffy</li>
+		<li IfModActive="Rihlsul.BigFluffies">1.7/ModCompat/Rihlsul/BigFluffy</li>      
+		<li IfModActive="BiomesTeam.BiomesCore">1.7/ModCompat/Biomes/Core</li>
+		<li IfModActive="BiomesTeam.BiomesPrehistoric">1.7/ModCompat/Biomes/Prehistoric</li>
+		<li IfModActive="BiomesTeam.Oasis">1.7/ModCompat/Biomes/Oasis</li>
 	  </v1.7>
 </loadFolders>
