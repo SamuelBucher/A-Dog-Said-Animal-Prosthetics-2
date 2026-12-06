@@ -113,8 +113,6 @@
 		<li IfModActive="BiomesTeam.BiomesPrehistoric">1.6/ModCompat/Biomes/Prehistoric</li>
 		<li IfModActive="BiomesTeam.Oasis">1.6/ModCompat/Biomes/Oasis</li>
 	  </v1.6>
-</loadFolders>
-	  </v1.6>
 	  <v1.7>
 		<li>/</li>
 		<li>1.7</li>
